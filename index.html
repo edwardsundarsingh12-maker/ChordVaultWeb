@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ChordVault — Find Your Next Chord</title>
+  <meta name="description" content="ChordVault is a beautiful, fully offline guitar chord finder for Android. Search any chord and get a professionally drawn diagram with finger numbers — instantly." />
+  <meta property="og:title" content="ChordVault — Find Your Next Chord" />
+  <meta property="og:description" content="Beautiful guitar chords, instantly. 180+ chords, finger-numbered diagrams, fully offline." />
+  <meta property="og:image" content="assets/app-1.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.svg" alt="ChordVault icon" />
+        ChordVault
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#workflow">Workflow</a></li>
+          <li><a href="#screenshots">Screenshots</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="whats-new.html">What's New</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.chordvault.app">Download</a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ Hero ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal in">
+          <span class="app-badge"><span class="dot"></span>Free · Works fully offline</span>
+          <h1>Find Your <span class="grad">Next Chord</span></h1>
+          <p class="lead">Type any chord — C, F#m7, B&#9837;maj7 — and get a professionally drawn diagram with finger numbers in a heartbeat. No account, no internet, no fuss.</p>
+          <div class="hero-actions">
+            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.chordvault.app" aria-label="Get ChordVault on Google Play">
+              <img src="assets/badge-googleplay.svg" alt="Get it on Google Play" />
+            </a>
+            <a class="btn btn-ghost" href="#features">See what's inside</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><b>180+</b><span>chords built in</span></div>
+            <div class="stat"><b>15</b><span>chord qualities</span></div>
+            <div class="stat"><b>100%</b><span>offline</span></div>
+          </div>
+        </div>
+        <div class="phone-stage reveal in d1">
+          <div class="phone behind left" aria-hidden="true"><img src="assets/app-1.jpg" alt="" loading="lazy" /></div>
+          <div class="phone front"><img src="assets/app-1.jpg" alt="ChordVault home screen with chord search and diagrams" /></div>
+          <div class="phone behind right" aria-hidden="true"><img src="assets/app-1.jpg" alt="" loading="lazy" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Features ============ -->
+    <section id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Features</p>
+          <h2>Everything a chord app <span class="grad">should be</span></h2>
+          <p class="lead">One purpose, done beautifully: search a chord, see exactly how to play it.</p>
+        </div>
+        <div class="cards">
+          <div class="card reveal">
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+            <h3>Instant search</h3>
+            <p>Results appear while you type. ChordVault understands real chord names — C, Am7, F#, Gsus4, B&#9837;maj7 — and even picks sharp or flat spelling from what you typed.</p>
+          </div>
+          <div class="card reveal d1">
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4v16M9.7 4v16M14.3 4v16M19 4v16M5 9h14M5 14h14"/><circle cx="9.7" cy="11.5" r="1.6" fill="currentColor" stroke="none"/></svg></div>
+            <h3>Diagrams that teach</h3>
+            <p>Every dot carries a finger number. Open and muted strings, barre chords, and fret positions are all drawn the way guitar books do it — only prettier.</p>
+          </div>
+          <div class="card reveal d2">
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div>
+            <h3>180+ chords, every key</h3>
+            <p>All 12 roots across 15 qualities — major, minor, 7ths, sus, dim, aug, 6, 9, 11, 13, add9, power — plus classic slash chords like D/F# and C/G.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg></div>
+            <h3>Swipe to explore</h3>
+            <p>Swipe through neighboring chords, step through qualities with the floating control bar, and flip between sharps and flats with one tap.</p>
+          </div>
+          <div class="card reveal d1">
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3.4 1-4.5 2.5C10.9 4 9.3 3 7.5 3A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></div>
+            <h3>Liked chords &amp; history</h3>
+            <p>Heart the shapes you're learning and they land in your Liked collection. Recent searches keep your practice session one tap away.</p>
+          </div>
+          <div class="card reveal d2">
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v6c0 5 4 8.4 9 9 5-.6 9-4 9-9V7Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3>Truly offline &amp; private</h3>
+            <p>The whole chord library ships inside the app. No account, no sign-in, and your favorites never leave your phone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Workflow ============ -->
+    <section id="workflow">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Workflow</p>
+          <h2>From "how do I play that?" to <span class="grad">playing it</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal">
+            <h3>Type the chord</h3>
+            <p>Start typing and suggestions appear instantly — or browse by category chips like Maj7, Sus4 and Slash.</p>
+          </div>
+          <div class="step reveal d1">
+            <h3>Read the diagram</h3>
+            <p>Numbered dots show which finger goes where. The hand guide explains the numbering if you're brand new.</p>
+          </div>
+          <div class="step reveal d2">
+            <h3>Swipe around it</h3>
+            <p>Slide to neighboring chords or switch the quality to hear how the shape family fits together.</p>
+          </div>
+          <div class="step reveal d3">
+            <h3>Save what you learn</h3>
+            <p>Tap the heart and build your own chord vault — ready for your next practice session.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Benefits ============ -->
+    <section id="benefits">
+      <div class="container benefits-grid">
+        <div class="reveal">
+          <p class="eyebrow">Why ChordVault</p>
+          <h2>Simple on purpose, <span class="grad">premium by design</span></h2>
+          <p class="lead" style="margin-top:16px">No tuner, no metronome, no clutter. ChordVault does one thing — finding and displaying guitar chords — and does it at a level that feels expensive.</p>
+        </div>
+        <ul class="check-list reveal d1">
+          <li class="check-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+            <div><b>Learn faster with finger numbers</b><span>Every diagram tells you exactly which finger presses which string.</span></div>
+          </li>
+          <li class="check-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+            <div><b>Every key, spelled your way</b><span>Prefer D&#9837; over C#? Flip the &#9839;/&#9837; toggle and the whole app follows.</span></div>
+          </li>
+          <li class="check-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+            <div><b>Works anywhere</b><span>Rehearsal room, campsite, airplane — the full library is on your phone.</span></div>
+          </li>
+          <li class="check-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+            <div><b>You control the ads</b><span>Watch one short ad and enjoy 10 ad-free minutes — stack as many as you like.</span></div>
+          </li>
+          <li class="check-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+            <div><b>Make it yours</b><span>Dark, light or system theme, five accent colors, adjustable diagram size.</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Screenshots ============ -->
+    <section id="screenshots">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Screenshots</p>
+          <h2>Take a <span class="grad">look inside</span></h2>
+        </div>
+        <div class="carousel-wrap reveal">
+          <button class="car-btn prev" aria-label="Previous screenshot">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg>
+          </button>
+          <div class="carousel" tabindex="0" aria-label="App screenshots">
+            <figure class="shot"><img src="assets/app-1.jpg" alt="Home screen: chord search, category chips and recent searches" loading="lazy" /></figure>
+          </div>
+          <button class="car-btn next" aria-label="Next screenshot">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions, <span class="grad">answered</span></h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>Is ChordVault free?<span class="plus"></span></summary>
+            <p>Yes. ChordVault is free and supported by ads. You can also watch a short rewarded ad any time to block all ads for 10 minutes — and every extra ad you watch stacks 10 more minutes on top.</p>
+          </details>
+          <details>
+            <summary>Does it work without internet?<span class="plus"></span></summary>
+            <p>Completely. The entire chord library is generated on your device, so search, diagrams, favorites and history all work with airplane mode on. A connection is only used to serve ads.</p>
+          </details>
+          <details>
+            <summary>Which chords are included?<span class="plus"></span></summary>
+            <p>All 12 roots across 15 qualities — major, minor, dominant 7, maj7, m7, dim, aug, sus2, sus4, 6, 9, 11, 13, add9 and power chords — plus curated slash chords like D/F#, C/G and G/B. That's 180+ voicings, each with correct fingering.</p>
+          </details>
+          <details>
+            <summary>What do the numbers inside the dots mean?<span class="plus"></span></summary>
+            <p>They're finger numbers: 1 is your index finger, 2 middle, 3 ring, 4 pinky. Tap the hand icon in the app for a built-in visual guide, including open (○) and muted (✕) string markers.</p>
+          </details>
+          <details>
+            <summary>Do I need an account?<span class="plus"></span></summary>
+            <p>No accounts, no sign-in, no email. Your liked chords and recent searches are stored only on your phone.</p>
+          </details>
+          <details>
+            <summary>Can it play the chord sound?<span class="plus"></span></summary>
+            <p>Not yet — chord playback is on the roadmap and the button is already waiting in the app. Follow the What's New page for updates.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section id="download">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Your next chord is <span class="grad">one search away</span></h2>
+          <p class="lead" style="max-width:46ch">Join guitarists who keep 180+ beautifully drawn chords in their pocket — free, offline, no account.</p>
+          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.chordvault.app" aria-label="Get ChordVault on Google Play">
+            <img src="assets/badge-googleplay.svg" alt="Get it on Google Play" style="height:54px;margin-inline:auto" />
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><img src="assets/icon.svg" alt="ChordVault icon" />ChordVault</a>
+          <p>Find beautiful guitar chords instantly. Fully offline, finger-numbered diagrams, zero clutter.</p>
+          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.chordvault.app" aria-label="Get ChordVault on Google Play">
+            <img src="assets/badge-googleplay.svg" alt="Get it on Google Play" loading="lazy" />
+          </a>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#workflow">Workflow</a></li>
+            <li><a href="#screenshots">Screenshots</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="whats-new.html">What's New</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal &amp; Contact</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="mailto:edwardsundarsingh12@gmail.com">edwardsundarsingh12@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> ChordVault. All rights reserved.</span>
+        <span>Google Play is a trademark of Google LLC.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
